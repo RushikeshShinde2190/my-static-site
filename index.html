@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A simple, thoughtful calculator for adding two numbers."
+    >
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Sum — A little addition calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="site-header" aria-label="Site header">
+        <a class="brand" href="./" aria-label="Sum home">
+          <span class="brand-mark" aria-hidden="true">∑</span>
+          <span>sum<span class="brand-period">.</span></span>
+        </a>
+        <span class="header-note">
+          <span class="status-dot" aria-hidden="true"></span>
+          A little tool for clear thinking
+        </span>
+      </header>
+
+      <section class="calculator-layout" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow"><span>01</span> &nbsp; THE EVERYDAY CALCULATOR</p>
+          <h1 id="page-title">Good things<br>add <span>up.</span></h1>
+          <p class="intro-copy">
+            A calm little space to bring two numbers together. No fuss, just
+            the answer.
+          </p>
+          <div class="tiny-equation" aria-hidden="true">
+            <span>1</span><span class="equation-plus">+</span><span>1</span>
+            <span class="equation-equals">=</span><span>2</span>
+          </div>
+        </div>
+
+        <div class="calculator-card">
+          <div class="card-heading">
+            <div>
+              <p class="card-kicker">LET’S WORK IT OUT</p>
+              <h2>Make a sum</h2>
+            </div>
+            <span class="card-icon" aria-hidden="true">＋</span>
+          </div>
+
+          <form id="addition-form" novalidate>
+            <div class="input-row">
+              <label class="number-field" for="first-number">
+                <span class="field-label">First number</span>
+                <input
+                  id="first-number"
+                  name="first-number"
+                  type="number"
+                  step="any"
+                  inputmode="decimal"
+                  placeholder="e.g. 24"
+                  autocomplete="off"
+                  aria-describedby="calculation-message"
+                >
+              </label>
+              <span class="operator" aria-hidden="true">+</span>
+              <label class="number-field" for="second-number">
+                <span class="field-label">Second number</span>
+                <input
+                  id="second-number"
+                  name="second-number"
+                  type="number"
+                  step="any"
+                  inputmode="decimal"
+                  placeholder="e.g. 18"
+                  autocomplete="off"
+                  aria-describedby="calculation-message"
+                >
+              </label>
+            </div>
+
+            <button class="add-button" type="submit">
+              <span>Add them up</span>
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="form-message" id="calculation-message" role="status" aria-live="polite">
+              Enter two numbers to get started.
+            </p>
+          </form>
+
+          <div class="result-panel" aria-live="polite" aria-atomic="true">
+            <span class="result-label">YOUR RESULT</span>
+            <output class="result-value" id="result" for="first-number second-number">—</output>
+          </div>
+          <p class="card-footnote">
+            <span aria-hidden="true">✳</span> The simplest things can be useful.
+          </p>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>Made for the little things.</span>
+        <span>One step at a time <span aria-hidden="true">↗</span></span>
+      </footer>
+    </main>
+  </body>
+</html>
